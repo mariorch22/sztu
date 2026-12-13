@@ -1,0 +1,1 @@
+- [cve-watch](https://github.com/mariorch22/cve-watch) (submodule — clone this repo with `git clone --recurse-submodules https://github.com/mariorch22/sztu`)

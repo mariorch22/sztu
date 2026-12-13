@@ -2,3 +2,7 @@
 	path = tactile_robotics/labs
 	url = https://github.com/mariorch22/sztu-tactile-robotics.git
 	branch = semester
+[submodule "fintech_and_innovation/cve-watch"]
+	path = fintech_and_innovation/cve-watch
+	url = https://github.com/mariorch22/cve-watch.git
+	branch = main
